@@ -1,12 +1,6 @@
 name: Build Study Reports
 on:
   workflow_dispatch:
-  issues:
-    types: [opened]
-  issue_comment:
-    types: [created]
-  schedule:
-    - cron: "5 15 * * *"  # KST 00:05
 concurrency:
   group: study-report
   cancel-in-progress: true
